@@ -1,0 +1,20 @@
+
+{
+  "manifest_version": 3,
+  "name": "How-To Guide",
+  "version": "1.0",
+  "description": "Records clicks and page navigations to create a step-by-step guide.",
+  "permissions": ["storage", "tabs", "activeTab", "scripting"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_title": "Start/Stop Recording"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["summary.html", "summary.css"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

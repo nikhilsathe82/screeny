@@ -1,0 +1,24 @@
+
+body {
+  font-family: sans-serif;
+  margin: 20px;
+  background-color: #f4f4f9;
+  color: #333;
+}
+.step {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+  background-color: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+.step h2 {
+  color: #007bff;
+}
+.step img {
+  max-width: 100%;
+  border-radius: 5px;
+  margin-top: 10px;
+  border: 1px solid #eee;
+}
